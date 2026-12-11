@@ -28,6 +28,15 @@
     <item first="0xe06c" second="0x1173" result="0x1164"/>  <!-- ᅬ   + ㅡ  → ㅒ -->
     <item first="0x1173" second="0xe06c" result="0x1164"/>  <!-- ᅬ   + ㅡ  → ㅒ -->
 
+    <item first="0xe071" second="0x1165" result="0x116f"/>
+    <item first="0x1165" second="0xe071" result="0x116f"/>
+    <item first="0xe071" second="0x1166" result="0x1170"/>
+    <item first="0x1166" second="0xe071" result="0x1170"/>
+    <item first="0xe06c" second="0x1167" result="0x1168"/>
+    <item first="0x1167" second="0xe06c" result="0x1168"/>
+    <item first="0xe06c" second="0x1169" result="0x1174"/>
+    <item first="0x1169" second="0xe06c" result="0x1174"/>
+
     <!-- autogen -->
     <item first="0x1161" second="0x5b" result="0x11b1"/> <!-- ᅡ    ᆱ   autogen -->
     <item first="0x1162" second="0x5b" result="0x11b6"/> <!-- ᅢ    ᆶ   autogen -->
