@@ -28,14 +28,14 @@
     <item first="0xe06c" second="0x1173" result="0x1164"/>  <!-- ᅬ   + ㅡ  → ㅒ -->
     <item first="0x1173" second="0xe06c" result="0x1164"/>  <!-- ᅬ   + ㅡ  → ㅒ -->
 
-    <item first="0xe071" second="0x1165" result="0x116f"/>
-    <item first="0x1165" second="0xe071" result="0x116f"/>
-    <item first="0xe071" second="0x1166" result="0x1170"/>
-    <item first="0x1166" second="0xe071" result="0x1170"/>
-    <item first="0xe06c" second="0x1167" result="0x1168"/>
-    <item first="0x1167" second="0xe06c" result="0x1168"/>
-    <item first="0xe06c" second="0x1169" result="0x1174"/>
-    <item first="0x1169" second="0xe06c" result="0x1174"/>
+    <item first="0xe071" second="0x1165" result="0x116f"/>  <!-- 9(ㅜ) + ㅓ    → ㅝ -->
+    <item first="0x1165" second="0xe071" result="0x116f"/>  <!-- ㅓ    + 9(ㅜ) → ㅝ -->
+    <item first="0xe071" second="0x1166" result="0x1170"/>  <!-- 9(ㅜ) + ㅔ    → ㅞ -->
+    <item first="0x1166" second="0xe071" result="0x1170"/>  <!-- ㅔ    + 9(ㅜ) → ㅞ -->
+    <item first="0xe06c" second="0x1167" result="0x1168"/>  <!-- /(ㅗ) + ㅕ    → ㅖ -->
+    <item first="0x1167" second="0xe06c" result="0x1168"/>  <!-- ㅕ    + /(ㅗ) → ㅖ -->
+    <item first="0xe06c" second="0x1169" result="0x1174"/>  <!-- /(ㅗ) + v(ㅗ) → ㅢ -->
+    <item first="0x1169" second="0xe06c" result="0x1174"/>  <!-- v(ㅗ) + /(ㅗ) → ㅢ -->
 
     <!-- autogen -->
     <item first="0x1161" second="0x5b" result="0x11b1"/> <!-- ᅡ    ᆱ   autogen -->
